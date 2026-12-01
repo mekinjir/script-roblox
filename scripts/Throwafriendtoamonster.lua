@@ -58,8 +58,7 @@ if game.PlaceId ~= TARGET_PLACE_ID then
     desc.Position = UDim2.new(0, 22, 0, 78)
     desc.Size = UDim2.new(1, -44, 0, 58)
     desc.Font = Enum.Font.GothamMedium
-    desc.Text = "Script ini tidak support map ini.
-Silakan teleport ke map yang didukung MEKI HUB."
+    desc.Text = "Script ini tidak support map ini.\nSilakan teleport ke map yang didukung MEKI HUB."
     desc.TextColor3 = Color3.fromRGB(220, 223, 232)
     desc.TextSize = 14
     desc.TextWrapped = true
